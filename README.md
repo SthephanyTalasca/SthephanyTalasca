@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="[https://sthephany.dev](https://portifoliosthephanytalasca.vercel.app/#inicio)"><img src="[https://img.shields.io/badge/Portfólio-STHEPHANY.DEV-E4572E?style=for-the-badge](https://portifoliosthephanytalasca.vercel.app/#inicio)" alt="Portfólio"></a>
+  <a href="https://portifoliosthephanytalasca.vercel.app/#inicio"><img src="[https://img.shields.io/badge/Portfólio-STHEPHANY.DEV-E4572E?style=for-the-badge](https://portifoliosthephanytalasca.vercel.app/#inicio)" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/sthephany-talasca-037515232/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://instagram.com/stalasca"><img src="https://img.shields.io/badge/@stalasca-111111?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
