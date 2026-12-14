@@ -56,6 +56,16 @@ Todos os meus projetos, com contexto, prints e o que eu aprendi em cada um, est�
 - Cerca de **87% do trabalho** concentrado em três produtos: os avaliadores de reuniões com IA (atendimento e comercial) e o fluxo de onboarding
 - A maior parte é código interno, em repositórios privados
 
+**Linguagens** (somando todos os repositórios)
+
+| Linguagem | Tamanho | % |
+|---|---|---|
+| HTML | ~3,6 MB | 63,2% |
+| JavaScript | ~1,6 MB | 27,4% |
+| TypeScript | ~488 KB | 8,6% |
+| CSS | ~36 KB | 0,6% |
+| PLpgSQL | ~7 KB | 0,1% |
+
 ---
 
 <p align="center">
