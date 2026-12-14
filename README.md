@@ -22,12 +22,12 @@ Comecei em Customer Success. Atendendo cliente todo dia, percebi que boa parte d
 Então comecei a automatizar. Depois a programar. Hoje construo ferramentas com IA, integrações entre sistemas e aplicações web do zero.
 
 - 💼 Customer Success + projetos de automação
-- 🎓 Pós em Desenvolvimento Full Stack e graduação em Análise de Sistemas
+- 🎓 Pós em Desenvolvimento Full Stack 
 - 📍 Barra Velha, SC · aberta a vagas remotas em **AI Ops, CS Ops, RevOps e automação**
 
 ### 🌐 Meu portfólio
 
-Todos os meus projetos, com contexto, prints e o que eu aprendi em cada um, estão em **[STHEPHANY.DEV](https://sthephany.dev)**.
+Todos os meus projetos, com contexto, prints e o que eu aprendi em cada um, estão em **[STHEPHANY.DEV](https://portifoliosthephanytalasca.vercel.app/)**.
 
 ### O que eu construo
 
