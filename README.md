@@ -45,10 +45,16 @@ Todos os meus projetos, com contexto, prints e o que eu aprendi em cada um, est�
 
 ### Números
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sthephanytalascav&show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sthephanytalascav&layout=compact&theme=transparent&hide_border=true" alt="Linguagens">
+<p align="center">
+  <img src="https://img.shields.io/badge/Pull_requests-660-E4572E?style=for-the-badge" alt="660 pull requests">
+  <img src="https://img.shields.io/badge/Mesclados-618-2EA043?style=for-the-badge" alt="618 mesclados">
+  <img src="https://img.shields.io/badge/Abertos-42-0A66C2?style=for-the-badge" alt="42 abertos">
+  <img src="https://img.shields.io/badge/Fechados_sem_merge-0-111111?style=for-the-badge" alt="0 fechados sem merge">
 </p>
+
+- **660 pull requests** em 14 repositórios, **618 já mesclados** e nenhum fechado sem merge
+- Cerca de **87% do trabalho** concentrado em três produtos: os avaliadores de reuniões com IA (atendimento e comercial) e o fluxo de onboarding
+- A maior parte é código interno, em repositórios privados
 
 ---
 
