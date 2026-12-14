@@ -46,8 +46,8 @@ Todos os meus projetos, com contexto, prints e o que eu aprendi em cada um, est√
 ### N√∫meros
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Sthephanytalasca&show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sthephanytalasca&layout=compact&theme=transparent&hide_border=true" alt="Linguagens">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sthephanytalascav&show_icons=true&theme=transparent&hide_border=true&count_private=true" alt="GitHub stats">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sthephanytalascav&layout=compact&theme=transparent&hide_border=true" alt="Linguagens">
 </p>
 
 ---
